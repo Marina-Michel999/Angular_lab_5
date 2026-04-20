@@ -5,8 +5,8 @@ import { DataService, Student } from '../data.service';
 
 @Component({
   selector: 'app-students',
-  templateUrl: './students.component.html',
-  styleUrls: ['./students.component.css']
+  templateUrl: 'students.component.html',
+  styleUrls: ['students.component.css']
 })
 export class StudentsComponent  {
 
