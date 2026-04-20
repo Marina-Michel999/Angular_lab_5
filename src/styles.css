@@ -1,1 +1,6 @@
 /* You can add global styles to this file, and also import other style files */
+.active {
+  background-color: rgb(112, 112, 237);
+  border-radius: 30px;
+  padding: 5px 15px;
+}

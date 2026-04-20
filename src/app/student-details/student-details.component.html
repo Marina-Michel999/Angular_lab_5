@@ -1,0 +1,57 @@
+<div class="container mt-4" *ngIf="student">
+
+  <div class="card shadow-lg">
+
+    <div class="card-header bg-primary text-white text-center">
+      <h4>Student Details</h4>
+    </div>
+
+    <div class="card-body">
+
+      <div class="row">
+
+        <div class="col-md-6">
+          <p>ID: {{ student.id }}</p>
+          <p>First Name: {{ student.firstName }}</p>
+          <p>Last Name: {{ student.lastName }}</p>
+          <p>Age: {{ student.age }}</p>
+          <p>Gender: {{ student.gender }}</p>
+          <p>Email: {{ student.email }}</p>
+        </div>
+
+        <div class="col-md-6">
+          <p>Phone: {{ student.phone }}</p>
+          <p>Address: {{ student.address }}</p>
+          <p>City: {{ student.city }}</p>
+          <p>Country: {{ student.country }}</p>
+          <p>Department: {{ student.department }}</p>
+          <p>Level: {{ student.level }}</p>
+        </div>
+
+      </div>
+
+      <hr>
+
+      <div class="row">
+
+        <div class="col-md-6">
+          <p>GPA: {{ student.GPA }}</p>
+          <p>Enrollment Date: {{ student.enrollmentDate }}</p>
+        </div>
+
+        <div class="col-md-6">
+          <p>
+            Status:
+            <span [ngClass]="student.isActive ? 'text-success' : 'text-danger'">
+              {{ student.isActive ? 'Active' : 'Inactive' }}
+            </span>
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
